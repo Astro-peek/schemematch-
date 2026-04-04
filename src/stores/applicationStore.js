@@ -8,7 +8,7 @@
  */
 
 import { SCHEMES as STATIC_SCHEMES, STAGE_TIMELINES, DOCUMENTS_MAP, STAGE_CONFIG } from '../data/mockData';
-import { saveApplication } from '../firebase';
+import { saveApplication } from '../config/firebase';
 
 // ── runtime store ──────────────────────────────────────────────────────────────
 let _schemes = [...STATIC_SCHEMES];

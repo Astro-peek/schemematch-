@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import schemes from '../data/schemes';
-import { saveApplication, uploadDocument } from '../firebase';
+import { saveApplication, uploadDocument } from '../config/firebase';
 import { addAppliedScheme } from '../stores/applicationStore';
 import DigiLockerMock from './DigiLockerMock';
 
